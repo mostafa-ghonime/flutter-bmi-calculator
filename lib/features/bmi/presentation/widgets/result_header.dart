@@ -15,7 +15,7 @@ class ResultHeader extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Text('Your Result:', style: AppTextStyles.screenTitle),
-        const SizedBox(height: 2),
+        const SizedBox(height: 8),
         IconButton(
           onPressed: onBack,
           tooltip: 'Back',
