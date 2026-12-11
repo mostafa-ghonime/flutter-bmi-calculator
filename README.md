@@ -4,6 +4,8 @@ A complete Flutter app rebuilt from a [Figma community design](https://www.figma
 Both screens, the palette, the type scale and the interactions are taken from the
 file; the logic underneath is real.
 
+**Live demo:** <https://mostafa-ghonime.github.io/flutter-bmi-calculator/>
+
 | Input | Result |
 | --- | --- |
 | ![Input screen](docs/screenshots/input-screen.png) | ![Result screen](docs/screenshots/result-screen.png) |
@@ -77,6 +79,7 @@ Requires Flutter 3.35 or newer (Dart 3.9).
 ```bash
 flutter pub get
 flutter run                # a connected device or emulator
+flutter run -d chrome      # or straight in a browser
 flutter test               # 16 tests
 flutter build apk --release
 ```
